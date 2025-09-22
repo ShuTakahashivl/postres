@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pastelería de mi novia</title>
+  <style>
+    /* Estilo general */
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      background: #fffaf5;
+    }
+
+    header {
+      background: #c45a5a;
+      color: white;
+      padding: 20px 10px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    p {
+      margin: 5px 0 0;
+    }
+
+    /* Catálogo */
+    .catalog {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px 10px;
+    }
+
+    /* Tarjeta de producto */
+    .item {
+      background: white;
+      border-radius: 12px;
+      width: 220px;
+      padding: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .item:hover {
+      transform: translateY(-5px);
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin: 10px 0 5px;
+    }
+
+    p.description {
+      font-size: 14px;
+      color: #555;
+      margin: 0 0 10px;
+    }
+
+    /* Botón */
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #c45a5a;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: #a64545;
+    }
+
+    /* Responsivo */
+    @media (max-width: 600px) {
+      .catalog {
+        flex-direction: column;
+        align-items: center;
+      }
+      .item {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>🍰 Pastelería de mi novia</h1>
+    <p>Dulces hechos a mano para ti</p>
+  </header>
+
+  <!-- Catálogo -->
+  <main class="catalog">
+    <!-- Producto 1 -->
+    <div class="item">
+      <img src="choux.jpg" alt="Crema pastelera">
+      <h2>Profiteroles (Crema Pastelera)</h2>
+      <p class="description">Masa suave rellena de deliciosa crema pastelera</p>
+      <a class="btn" href="https://wa.me/595XXXXXXXXX?text=Quiero%20pedir%20Profiteroles%20(Crema%20Pastelera)" target="_blank">Pedir por WhatsApp</a>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="item">
+      <img src="cheesecake.jpg" alt="Tarta de queso">
+      <h2>Tarta de Queso</h2>
+      <p class="description">Sabor intenso y textura cremosa</p>
+      <a class="btn" href="https://wa.me/595XXXXXXXXX?text=Quiero%20pedir%20Tarta%20de%20Queso" target="_blank">Pedir por WhatsApp</a>
+    </div>
+
+    <!-- Más productos pueden añadirse aquí -->
+  </main>
+
+</body>
+</html>
